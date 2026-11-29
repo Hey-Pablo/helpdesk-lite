@@ -2,15 +2,15 @@
 
 ![Demo](docs/demo.gif)
 
-> **Demonstração:** Contas de exemplo disponíveis
-
 ## Status: concluído (CI verde, RLS testado)
 
 ![CI](https://github.com/Hey-Pablo/helpdesk-lite/actions/workflows/ci.yml/badge.svg)
 
+> **Demonstração:** em breve
+
 Sistema de chamados com três papéis (solicitante, atendente e administrador), fluxo de status, comentários públicos e internos, prazo por prioridade (SLA) e painel de indicadores.
 
-## O que prova
+## O que prove
 
 Aplicação completa com autenticação, regras de acesso no banco, modelagem e front-end tipado. É o projeto central para as vagas de Suporte e de Desenvolvedor.
 
@@ -27,22 +27,6 @@ React, TypeScript, Vite, Tailwind CSS, React Router e TanStack Query. Supabase (
 ### Meus Chamados (Solicitante)
 
 ![Meus Chamados](docs/img/2-meus-chamados-solicitante.png)
-
-### Novo Chamado
-
-![Novo Chamado](docs/img/3-novo-chamado.png)
-
-### Fila de Atendimento (Atendente)
-
-![Fila](docs/img/4-fila-atendente.png)
-
-### Painel de Administração
-
-![Admin](docs/img/5-admin.png)
-
-### Detalhe do Chamado
-
-![Chamado Detalhe](docs/img/6-chamado-detalhe.png)
 
 ## Estrutura
 
@@ -203,7 +187,7 @@ O projeto é **offline por padrão** - não requer banco hospedado para funciona
 - Comentários internos não podem ser editados ainda
 - Filtros avançados na fila não foram implementados (busca por categoria, palavras-chave)
 - Notificações em tempo real não estão ativas (precisa de Supabase Realtime)
-- O painel de indicadores é uma visão SQL estática, não dinâmica em tempo real
+- O painel de indicadores é uma visão SQL estática, não dinâmico em tempo real
 
 ## Próximos passos
 
