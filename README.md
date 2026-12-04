@@ -1,4 +1,5 @@
 # Help Desk Lite
+> **Demonstração:** em breve
 
 ![Demo](docs/demo.gif)
 
@@ -6,11 +7,9 @@
 
 ![CI](https://github.com/Hey-Pablo/helpdesk-lite/actions/workflows/ci.yml/badge.svg)
 
-> **Demonstração:** em breve
-
 Sistema de chamados com três papéis (solicitante, atendente e administrador), fluxo de status, comentários públicos e internos, prazo por prioridade (SLA) e painel de indicadores.
 
-## O que prove
+## O que prova
 
 Aplicação completa com autenticação, regras de acesso no banco, modelagem e front-end tipado. É o projeto central para as vagas de Suporte e de Desenvolvedor.
 
@@ -53,22 +52,26 @@ helpdesk-lite/
 ## Funcionalidades implementadas
 
 ### Para o solicitante
+
 - **Login** com autenticação Supabase
 - **Meus chamados**: lista os chamados abertos
 - **Novo chamado**: abre chamado com categoria e prioridade
 - **Detalhes do chamado**: visualiza histórico, comentários e prazo
 
 ### Para o atendente
+
 - **Fila de atendimento**: lista com ordenação por SLA (verde/amarelo/vermelho)
 - **Assumir chamado**: muda status de aberto para em atendimento
 - **Mudança de status**: fluxo completo (em atendimento → aguardando usuário → em atendimento → resolvido → fechado → reaberto)
 - **Ver detalhes**: visualiza comentários e histórico
 
 ### Para o administrador
+
 - **Administração**: gerencia categorias e regras de SLA
 - **Painel de indicadores**: métricas de abertos, tempo médio, percentual no prazo, por categoria e atendente
 
 ### Comentários e histórico
+
 - Comentários públicos visíveis para todos
 - Comentários internos visíveis apenas para equipe
 - Histórico de mudanças de status com timestamps
@@ -83,6 +86,7 @@ npm run dev
 ```
 
 Para testes e build:
+
 ```bash
 npm test   # Testes com Vitest
 npm run build  # Verifica compilação
@@ -113,6 +117,7 @@ O badge do CI está no topo do README e reflete o status da última execução.
 A migração em `supabase/migrations` requer PostgreSQL 15 ou superior e o esquema Auth do Supabase. Ela cria tabelas, políticas RLS, gatilho de cálculo de SLA e visões do painel.
 
 Para um ambiente descartável, instale Supabase CLI e Docker:
+
 ```bash
 supabase init
 supabase start
@@ -133,7 +138,7 @@ npm test
 
 ```
  Test Files  5 passed (5)
-      Tests  19 passed (19)
+       Tests  19 passed (19)
 ```
 
 ### Testes de Row Level Security (RLS)
