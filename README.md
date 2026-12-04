@@ -1,6 +1,7 @@
 # Help Desk Lite
-
 > **Demonstração:** em breve
+
+![Demo](docs/demo.gif)
 
 ## Status: concluído (CI verde, RLS testado)
 
@@ -15,6 +16,16 @@ Aplicação completa com autenticação, regras de acesso no banco, modelagem e 
 ## Stack
 
 React, TypeScript, Vite, Tailwind CSS, React Router e TanStack Query. Supabase (Auth, PostgreSQL e RLS). Vitest e Testing Library. Vercel.
+
+## Telas
+
+### Login
+
+![Login](docs/img/1-login.png)
+
+### Meus Chamados (Solicitante)
+
+![Meus Chamados](docs/img/2-meus-chamados-solicitante.png)
 
 ## Estrutura
 
@@ -41,22 +52,26 @@ helpdesk-lite/
 ## Funcionalidades implementadas
 
 ### Para o solicitante
+
 - **Login** com autenticação Supabase
 - **Meus chamados**: lista os chamados abertos
 - **Novo chamado**: abre chamado com categoria e prioridade
 - **Detalhes do chamado**: visualiza histórico, comentários e prazo
 
 ### Para o atendente
+
 - **Fila de atendimento**: lista com ordenação por SLA (verde/amarelo/vermelho)
 - **Assumir chamado**: muda status de aberto para em atendimento
 - **Mudança de status**: fluxo completo (em atendimento → aguardando usuário → em atendimento → resolvido → fechado → reaberto)
 - **Ver detalhes**: visualiza comentários e histórico
 
 ### Para o administrador
+
 - **Administração**: gerencia categorias e regras de SLA
 - **Painel de indicadores**: métricas de abertos, tempo médio, percentual no prazo, por categoria e atendente
 
 ### Comentários e histórico
+
 - Comentários públicos visíveis para todos
 - Comentários internos visíveis apenas para equipe
 - Histórico de mudanças de status com timestamps
@@ -71,6 +86,7 @@ npm run dev
 ```
 
 Para testes e build:
+
 ```bash
 npm test   # Testes com Vitest
 npm run build  # Verifica compilação
@@ -101,6 +117,7 @@ O badge do CI está no topo do README e reflete o status da última execução.
 A migração em `supabase/migrations` requer PostgreSQL 15 ou superior e o esquema Auth do Supabase. Ela cria tabelas, políticas RLS, gatilho de cálculo de SLA e visões do painel.
 
 Para um ambiente descartável, instale Supabase CLI e Docker:
+
 ```bash
 supabase init
 supabase start
@@ -121,7 +138,7 @@ npm test
 
 ```
  Test Files  5 passed (5)
-      Tests  19 passed (19)
+       Tests  19 passed (19)
 ```
 
 ### Testes de Row Level Security (RLS)
@@ -175,7 +192,7 @@ O projeto é **offline por padrão** - não requer banco hospedado para funciona
 - Comentários internos não podem ser editados ainda
 - Filtros avançados na fila não foram implementados (busca por categoria, palavras-chave)
 - Notificações em tempo real não estão ativas (precisa de Supabase Realtime)
-- O painel de indicadores é uma visão SQL estática, não dinâmica em tempo real
+- O painel de indicadores é uma visão SQL estática, não dinâmico em tempo real
 
 ## Próximos passos
 
@@ -186,4 +203,4 @@ O projeto é **offline por padrão** - não requer banco hospedado para funciona
 
 ## Autor
 
-Pablo Dilio · [Portfólio](https://hey-pablo.github.io/pablo-dilio-portfolio/) · [LinkedIn](https://www.linkedin.com/in/pablo-dilio-4063991b2)
+Pablo Dilio · [Portfólio](https://hey-pablo.github.io/pablo-dilio-portfolio/) · [LinkedIn](https://www.linkedin.com/in/pablo-dilio-4063991b2/)
